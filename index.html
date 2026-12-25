@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,minimum-scale=1">
+		<title>Book cloth and end paper selector</title>
+        <link href="DynamicSelect.css" rel="stylesheet" type="text/css">
+        <style>
+        * {
+            box-sizing: border-box;
+            font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            font-size: 16px;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f3f4f7;
+        }
+        form {
+            max-width: 1000px;
+            width: 100%;
+             margin: 100px auto;
+            padding: 20px 20px 40px 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .selectors {
+            display: flex;
+            flex-direction: row;
+            padding: 20px 20px 40px 0;
+        }
+        .selectors div {
+            margin-right: 20px;
+        }
+        form h1 {
+            margin: 10px 0 5px;
+            font-size: 24px;
+            font-weight: 500;
+            color: #474b50;
+        }
+        .selectors div label {
+              display: flex;
+            margin: 25px 0 10px;
+            font-weight: 500;
+            color: #474b50;
+        }
+
+        @media (max-width: 800px) {
+        .selectors {
+            flex-direction: column;
+        }
+}
+        </style>
+	</head>
+	<body>
+        <form>
+            <h1>Book cloth and end paper selector</h1>
+            <div class="selectors">
+                <div>
+                <label for="endpaper">End Paper</label>
+                <select id="endpaper" name="endpaper"></select>
+                </div>
+
+                <div>
+                <label for="bookcloth">Book cloth</label>
+                <select id="bookcloth" name="bookcloth"></select>
+                </div>
+            </div>
+        </form>
+
+        <script src="DynamicSelect.js"></script>
+        <script>
+
+        new DynamicSelect('#endpaper', {
+            columns: 4,
+            height: '400px',
+            width: '450px',
+            dropdownWidth: '800px',
+            placeholder: 'Select an end paper',
+            data: [
+
+    {
+        "text": "Scandinavian Print Lokta Paper",
+        "img": "images/Scandinavian_Print_Lokta_Paper.jpg"
+    },
+    {
+        "text": "Florentine Print Field Guide to Foraging",
+        "img": "images/Florentine_Print_Field_Guide_to_Foraging.avif"
+    },
+    {
+        "text": "Florentine Print Vivaldi Sonata",
+        "img": "images/Florentine_Print_Vivaldi_Sonata.avif"
+    },
+    {
+        "text": "Florentine Print Dandelion Gold on Cream",
+        "img": "images/Florentine_Print_Dandelion_Gold_on_Cream.avif"
+    },
+    {
+        "text": "Florentine Print National Parks See America First",
+        "img": "images/Florentine_Print_National_Parks_See_America_First.avif"
+    },
+    {
+        "text": "Aitoh Japanese Decorative Paper Flower Petals Pink White Blue.jxl",
+        "img": "images/Aitoh_Japanese_Decorative_Paper_Flower_Petals_Pink_White_Blue.jxl"
+    },
+    {
+        "text": "Florentine Print National Parks",
+        "img": "images/Florentine_Print_National_Parks.avif"
+    },
+    {
+        "text": "Florentine Print Under the Sea",
+        "img": "images/Florentine_Print_Under_the_Sea.avif"
+    },
+    {
+        "text": "Chiyogami Crane Migration Tan",
+        "img": "images/Chiyogami_Crane_Migration_Tan.avif"
+    },
+    {
+        "text": "Florentine Print Leaves Green",
+        "img": "images/Florentine_Print_Leaves_Green.avif"
+    },
+    {
+        "text": "Indian Print Jungle Leaves Turquoise Black",
+        "img": "images/Indian_Print_Jungle_Leaves_Turquoise_Black.avif"
+    },
+    {
+        "text": "Katazome-shi Mountain Range Blue",
+        "img": "images/Katazome-shi_Mountain_Range_Blue.jpg"
+    },
+    {
+        "text": "Lokta Paper Hedgehog Light Brown",
+        "img": "images/Lokta_Paper_Hedgehog_Light_Brown.jpg"
+    },
+    {
+        "text": "Florentine Print Vintage Cats",
+        "img": "images/Florentine_Print_Vintage_Cats.avif"
+    },
+    {
+        "text": "Lokta Paper Succulents Gold and Black",
+        "img": "images/Lokta_Paper_Succulents_Gold_and_Black.jpg"
+    },
+    {
+        "text": "Screenprinted Lokta Paper Musical Instruments Black and Cream",
+        "img": "images/Screenprinted_Lokta_Paper_Musical_Instruments_Black_and_Cream.jpg"
+    },
+    {
+        "text": "Florentine Print Entomology",
+        "img": "images/Florentine_Print_Entomology.jpg"
+    },
+    {
+        "text": "Lokta Paper Sugar Skull Black on Cream",
+        "img": "images/Lokta_Paper_Sugar_Skull_Black_on_Cream.jpg"
+    }
+
+            ],
+        });
+
+        new DynamicSelect('#bookcloth', {
+            columns: 4,
+            height: '400px',
+            width: '450px',
+            dropdownWidth: '800px',
+            placeholder: 'Select a book cloth',
+            data: [
+
+     {
+        "text": "Allure Bookcloth Mahogany",
+        "img": "images/Allure_Bookcloth_Mahogany.avif"
+    },
+    {
+        "text": "Verona Bookcloth Lemon Appeal",
+        "img": "images/Verona_Bookcloth_Lemon_Appeal.avif"
+    },
+    {
+        "text": "Verona Bookcloth Sedona",
+        "img": "images/Verona_Bookcloth_Sedona.avif"
+    },
+    {
+        "text": "Verona Bookcloth Sapphire",
+        "img": "images/Verona_Bookcloth_Sapphire.avif"
+    },
+    {
+        "text": "Verona Bookcloth Forest",
+        "img": "images/Verona_Bookcloth_Forest.avif"
+    },
+    {
+        "text": "Verona Bookcloth Ablaze",
+        "img": "images/Verona_Bookcloth_Ablaze.avif"
+    },
+    {
+        "text": "Verona Bookcloth Summer Pool",
+        "img": "images/Verona_Bookcloth_Summer_Pool.avif"
+    },
+    {
+        "text": "Verona Bookcloth Rockn Red",
+        "img": "images/Verona_Bookcloth_Rockn_Red.avif"
+    },
+    {
+        "text": "Verona Bookcloth Espresso",
+        "img": "images/Verona_Bookcloth_Espresso.avif"
+    },
+    {
+        "text": "Verona Bookcloth Coal Black",
+        "img": "images/Verona_Bookcloth_Coal_Black.avif"
+    },
+    {
+        "text": "Verona Bookcloth Lilac",
+        "img": "images/Verona_Bookcloth_Lilac.avif"
+    },
+    {
+        "text": "Verona Bookcloth Snowflake",
+        "img": "images/Verona_Bookcloth_Snowflake.avif"
+    },
+    {
+        "text": "Verona Bookcloth Plum",
+        "img": "images/Verona_Bookcloth_Plum.avif"
+    }
+
+
+            ],
+        });
+
+        </script>
+    </body>
+</html>
